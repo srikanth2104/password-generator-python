@@ -20,7 +20,7 @@ A Python-based command-line application that generates secure random passwords u
 ## How to Run
 
 ```bash
-python pass.py
+python password_generator.py
 ```
 
 ## Example Output
